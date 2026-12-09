@@ -1,0 +1,101 @@
+day,minute,genre,location,mood,happiness,skipped,percent,repeated,hook,title,artist,reason
+1,840,hip hop,gym,5,5,FALSE,100,FALSE,beat,God's Plan,Drake,
+1,844,hip hop,gym,5,5,FALSE,100,FALSE,melody,Hotline Bling,Drake,
+1,847,hip hop,gym,5,6,FALSE,100,FALSE,vocals,Sunflower,Post Malone & Swae Lee,
+1,850,hip hop,gym,5,4,TRUE,10,FALSE,nostalgia,Ms. Jackson,OutKast,overplayed
+1,854,hip hop,gym,5,,TRUE,0,FALSE,,Can't Hold Us,Macklemore & Ryan Lewis,unfamiliar
+1,858,hip hop,gym,5,5,TRUE,50,FALSE,chorus,Old Town Road,Lil Nas X,overplayed
+1,861,hip hop,gym,5,,TRUE,0,FALSE,,LOVE.,Kendrick Lamar,unfamiliar
+1,864,hip hop,gym,5,7,FALSE,100,FALSE,vocals,BAND4BAND,Central Cee & Lil Baby,
+1,868,hip hop,gym,5,3,TRUE,50,FALSE,vocals,Sprinter,Central Cee & Dave,overplayed
+1,872,hip hop,gym,5,,TRUE,0,FALSE,,Doja,Central Cee,not my taste anymore
+1,875,hip hop,gym,5,3,FALSE,100,FALSE,nostalgia,Starlight,Dave,
+1,878,hip hop,gym,5,4,FALSE,100,FALSE,nostalgia,Goosebumps,Travis Scott,
+1,882,hip hop,gym,5,4,FALSE,100,FALSE,nostalgia,One Dance,Drake,
+1,886,hip hop,gym,5,6,FALSE,100,FALSE,melody,Passionfruit,Drake,
+1,889,hip hop,gym,5,7,FALSE,100,FALSE,nostalgia,In My Feelings,Drake,
+1,892,hip hop,gym,5,4,FALSE,100,FALSE,vocals,Hold On We're Going Home,Drake,
+1,896,hip hop,gym,5,6,FALSE,100,FALSE,melody,Controlla,Drake,
+1,900,hip hop,gym,5,7,TRUE,50,FALSE,chorus,Started From the Bottom,Drake,not my taste anymore
+1,903,hip hop,gym,5,6.5,FALSE,100,FALSE,beat,Verz,BK the Rula,
+2,540,rnb,uni,6,6,FALSE,100,FALSE,melody,Bad Habit,Steve Lacy,
+2,550,pop,uni,6,5,FALSE,100,FALSE,beat,Billie Jean,Michael Jackson,
+2,560,pop,uni,6,7,FALSE,100,FALSE,beat,Beat It,Michael Jackson,
+2,570,pop,uni,6,,TRUE,0,FALSE,,Smooth Criminal,Michael Jackson,boring
+2,580,pop,uni,6,4,TRUE,50,FALSE,nostalgia,Thriller,Michael Jackson,not my taste anymore
+2,590,pop,uni,6,7,FALSE,100,FALSE,vocals,Man in the Mirror,Michael Jackson,
+2,600,disco/funk,uni,6,6,FALSE,100,FALSE,beat,Superstition,Stevie Wonder,
+2,610,pop,uni,6,3,FALSE,100,FALSE,beat,Starboy,The Weeknd,
+2,620,rnb,uni,6,6,FALSE,100,FALSE,vocals,Work,Rihanna ft. Drake,
+2,630,rnb,uni,6,7,FALSE,100,FALSE,vocals,Don't,Bryson Tiller,
+2,640,rnb,uni,6,,TRUE,0,FALSE,,Yeah!,Usher,unfamiliar
+2,650,rnb,uni,6,4,FALSE,100,FALSE,melody,Under the Influence,Chris Brown,
+2,660,pop,uni,6,7,FALSE,100,FALSE,,Die With a Smile,Lady Gaga & Bruno Mars,
+2,670,rnb,uni,6,,TRUE,0,FALSE,,Redbone,Childish Gambino,unfamiliar
+2,680,pop,uni,6,5,FALSE,100,FALSE,melody,Peaches,Justin Bieber,
+2,690,rnb,uni,6,7,FALSE,100,FALSE,nostalgia,Location,Khalid,
+2,700,pop,uni,6,,TRUE,0,FALSE,,Die For You,The Weeknd,unfamiliar
+2,710,rnb,uni,6,5,FALSE,100,FALSE,beat,Leave the Door Open,Silk Sonic,
+2,720,rnb,uni,6,,TRUE,0,FALSE,,Earned It,The Weeknd,unfamiliar
+3,720,hip hop,shopping,5,6,FALSE,100,FALSE,chorus,Thiago Silva,Dave & AJ Tracey,
+3,724,hip hop,shopping,5,,TRUE,0,FALSE,,Screwface Capital,Dave,unfamiliar
+3,725,hip hop,shopping,5,,TRUE,0,FALSE,,Gorilla,Little Simz,unfamiliar
+3,726,hip hop,shopping,5,7,FALSE,100,FALSE,beat,Location,Dave ft. Burna Boy,
+4,840,hip hop,library,6,6,FALSE,100,FALSE,beat,Clash,Dave & Stormzy,
+4,844,pop,library,6,6,FALSE,100,FALSE,melody,Illegal,PinkPantheress,
+4,847,hip hop,library,6,7,FALSE,100,FALSE,nostalgia,Funky Friday,Dave ft. Fredo,
+5,5,rock,work,4,2,FALSE,100,FALSE,vocals,Iris,Goo Goo Dolls,
+5,770,pop,uni,5,5,FALSE,100,FALSE,vocals,Rock with you,Michael Jackson,
+5,777,hip hop,uni,5,6,FALSE,100,FALSE,beat,Bad Trap remix,Michael Jackson,
+5,781,rock,uni,5,6,FALSE,100,FALSE,nostalgia,Sparks,Coldplay,
+5,785,rnb,uni,5,4,TRUE,10,FALSE,melody,Stand by me,Ben E. King,overplayed
+5,790,hip hop,uni,5,7,FALSE,100,FALSE,nostalgia,Jungle,A boogie,
+5,806,pop,canteen,5,6,FALSE,100,FALSE,beat,You belong with me,Taylor Swift,
+6,1043,disco/funk,uni,6,5,FALSE,75,FALSE,vocals,September,Earth Wind and Fire,
+7,840,hip hop,gym,8,9,FALSE,100,FALSE,melody,Oceans,Jay-Z ft. Frank Ocean,
+7,845,hip hop,gym,8,9,FALSE,100,FALSE,vocals,Beautiful Me,Dappy,
+7,850,hip hop,gym,8,8,FALSE,100,FALSE,lyrics,2002,BK the Eula,
+7,854,hip hop,gym,8,6.5,FALSE,100,FALSE,nostalgia,Heartless,Kanye West,
+7,858,rnb,gym,8,6.5,FALSE,100,FALSE,chorus,Slide,Toosii,
+7,862,hip hop,gym,8,6.5,FALSE,100,FALSE,chorus,Nevada,NBA YoungBoy,
+7,866,hip hop,gym,8,7,FALSE,100,FALSE,beat,Family Matters,Drake,
+7,874,hip hop,gym,8,7,FALSE,100,FALSE,vocals,Janice STFU,Drake,
+7,878,rnb,gym,8,7,FALSE,100,FALSE,vocals,Slime You Out,Drake ft. SZA,
+8,840,pop,gym,4,5,FALSE,100,FALSE,chorus,Cruel Summer,Taylor Swift,
+8,844,hip hop,gym,4,7,FALSE,100,FALSE,vocals,No Friends in the Industry,Drake,
+10,600,pop,gym,7,2,TRUE,10,FALSE,nostalgia,Shake It Off,Taylor Swift,overplayed
+10,601,pop,gym,7,4,TRUE,10,FALSE,vocals,Love Story,Taylor Swift,not my taste anymore
+10,602,pop,gym,7,6,TRUE,10,FALSE,melody,Espresso,Sabrina Carpenter,overplayed
+10,603,pop,gym,7,5,TRUE,10,FALSE,chorus,Levitating,Dua Lipa,boring
+10,604,pop,gym,7,8,FALSE,100,FALSE,vocals,As It Was,Harry Styles,
+10,607,pop,gym,7,8,FALSE,100,FALSE,melody,Adore You,Harry Styles,
+10,611,pop,gym,7,4,TRUE,10,FALSE,chorus,Flowers,Miley Cyrus,not my taste anymore
+10,612,pop,gym,7,4,TRUE,10,FALSE,nostalgia,drivers license,Olivia Rodrigo,not my taste anymore
+10,613,pop,gym,7,5,TRUE,50,FALSE,beat,Shape of You,Ed Sheeran,not my taste anymore
+10,615,pop,gym,7,7,FALSE,100,FALSE,melody,Blinding Lights,The Weeknd,
+10,619,pop,gym,7,7,FALSE,100,FALSE,nostalgia,APT.,Rosé & Bruno Mars,
+10,622,pop,gym,7,7,FALSE,100,FALSE,beat,Uptown Funk,Mark Ronson ft. Bruno Mars,
+10,960,rnb,train,5,6,FALSE,100,FALSE,nostalgia,White Ferrari,Frank Ocean,
+10,965,rnb,train,5,2,TRUE,50,FALSE,vocals,Thinkin Bout You,Frank Ocean,overplayed
+10,967,rnb,train,5,3,FALSE,100,FALSE,vocals,Pink + White,Frank Ocean,
+10,971,rnb,train,5,2,TRUE,20,FALSE,,Nights,Frank Ocean,unfamiliar
+10,972,rnb,train,5,6,FALSE,100,FALSE,melody,Bad Habit,Steve Lacy,
+10,1172,rnb,walking,4,6,FALSE,100,FALSE,melody,Evergreen,Omar Apollo,
+11,360,disco/funk,home,6,3,TRUE,10,FALSE,beat,24K Magic,Bruno Mars,not my taste anymore
+11,1047,hip hop,uni,4,5,FALSE,50,FALSE,vocals,Shut It Down,Drake,
+11,1080,pop,uni,4,7,FALSE,100,FALSE,melody,Fly Day Chinatown,Yasuha,
+11,1084,pop,uni,8,8,FALSE,100,TRUE,nostalgia,Fight for This Love,Cheryl Cole,
+11,1092,hip hop,uni,7,6,TRUE,75,FALSE,beat,Yes Indeed,Lil Baby & Drake,overplayed
+11,1273,hip hop,commute,5,6,FALSE,100,FALSE,chorus,Dead Fresh,Lil Baby,
+11,1290,hip hop,commute,5,5,FALSE,100,FALSE,vocals,Hannah Montana,Drake,
+11,1320,pop,gym,6,,TRUE,0,FALSE,nostalgia,Sorry,Justin Bieber,overplayed
+11,1321,pop,gym,6,4,FALSE,100,FALSE,melody,Stay,The Kid LAROI & Justin Bieber,
+11,1324,pop,gym,6,6,TRUE,50,FALSE,melody,Treat You Better,Shawn Mendes,not my taste anymore
+11,1326,pop,gym,6,4,TRUE,10,FALSE,,Attention,Charlie Puth,boring
+11,1327,pop,gym,6,4,TRUE,10,FALSE,nostalgia,Story of My Life,One Direction,overplayed
+11,1345,rnb,gym,6,3,TRUE,25,FALSE,melody,Snooze,SZA,overplayed
+11,1346,rnb,gym,6,6,FALSE,100,FALSE,vocals,Good Days,SZA,
+11,1351,rnb,gym,6,6,FALSE,100,FALSE,vocals,Kill Bill,SZA,
+11,1354,rnb,gym,6,6,FALSE,100,FALSE,vocals,The Weekend,SZA,
+11,1359,rnb,gym,6,,TRUE,0,FALSE,,Love Galore,SZA,unfamiliar
+11,1360,rnb,gym,6,4,TRUE,50,FALSE,chorus,Nobody Gets Me,SZA,overplayed
