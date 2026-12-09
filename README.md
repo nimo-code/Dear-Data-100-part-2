@@ -8,8 +8,8 @@ SCAMPER:
 * Modify: I modified the colour of each fader to represent text instead of just text.
 * Put to another use: I put the vertical faders to another use as you can see the exact degree to which each song boosted or lowered my mood.
 * Eliminate: I removed axis numbers so colours,fader height and hover can tell the story.
-* Reverse: Hollow caps represent that a song was skipped instead of it being filled in, allowing me to see songs I did not like more clearly. 
+* Reverse: Hollow caps represent that a song was skipped instead of it being filled in, allowing me to see songs I did not like more clearly.
 
-  How to Run:
+How to Run:
 
   Open code folder in processing which should load Vcode.pde,Tcode.pde and data folder containing songs.CSV
